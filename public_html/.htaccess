@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Redirect /story/1 to post.php?id=1 invisibly
+RewriteRule ^story/([0-9]+)/?$ post.php?id=$1 [L,QSA]
+
+# Optional: Hide .php extensions for other pages (like login.php -> /login)
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}\.php -f
+RewriteRule ^(.*)$ $1.php [L]
