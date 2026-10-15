@@ -1,7 +1,3 @@
-# KhayalGali Publishing Studio: portfolio demonstration
+# Local demo
 
-PHP writing and publishing website with author dashboard.
-
-These images contain the cleaned application source, without production databases or private configuration. They are stored in a private Docker Hub repository. Runtime secrets are supplied by the local demo launcher.
-
-- `lakshaywalia666/portfolio-demos:khayalgali-publishing-studio-20261010-1`
+Empty MariaDB schema and fictional journal content. Local demo entry is gated by PORTFOLIO_DEMO=1. Text publishing/reading are verified; media and production security need further review.

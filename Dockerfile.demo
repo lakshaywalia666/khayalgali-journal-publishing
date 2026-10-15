@@ -1,2 +1,6 @@
-FROM lakshaywalia666/portfolio-demos:php-runtime-20261010-1
+FROM php:8.3-apache
+RUN docker-php-ext-install pdo_mysql
+RUN apt-get update && apt-get install -y --no-install-recommends libonig-dev && docker-php-ext-install mbstring && rm -rf /var/lib/apt/lists/*
+RUN a2enmod rewrite
 COPY public_html/ /var/www/html/
+RUN mkdir -p /var/www/html/uploads && chown -R www-data:www-data /var/www/html/uploads /var/www/html/daily_thought.txt
